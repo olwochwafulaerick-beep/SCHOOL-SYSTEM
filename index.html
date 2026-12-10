@@ -14,18 +14,19 @@
         </nav> 
    </header>
    <aside>
-        <a href="#admin">Admin</a>
-        <a href="#teachers">Tutors</a>
-        <a href="#students">Students</a>
-        <a href="#fees">Finances</a>
-        <a href="#results">Exams</a>
+        <button class="nav-btns" id="admin-section">Admin</button>
+        <button class="nav-btns" id="tutors-section">Tutors</button>
+        <button class="nav-btns" id="students-section">Students</button>
+        <button class="nav-btns" id="finances-section">Finances</button>
+        <button class="nav-btns" id="exams-section">Exams</button>
         
    </aside>
-   <section id="admin">
-        <div>
-            <button>ADMIN NEW STUDENTS</button><br>
-            <button>EMPLOY NEW TUTORS</button><br>
-            <button>VIEW STUDENT RECORDS</button>
+   <hr>
+   <section id="admin" style="display: none;">
+        <div class="form">
+            <button class="admin-btns">ADMIT NEW STUDENTS</button><br>
+            <button class="admin-btns">EMPLOY NEW TUTORS</button><br>
+            <button class="admin-btns">VIEW STUDENT RECORDS</button>
         </div>
 
         <div id="student-admission-form" class="form">
@@ -59,7 +60,7 @@
             <center>
 
                 <form action="POST">
-                    <H2>ADMISSION FORM</H2>
+                    <H2>EMPLOYMENT FORM</H2>
                     <label for="student-name">Teachers Name</label><br><br>
                     <input type="text" id="teachers-name"><br><br>
                     <label for="TSC-number">TSC Number</label><br><br>
@@ -90,5 +91,12 @@
    <section id="students"></section>
    <section id="fees"></section>
    <section id="results"></section>
+
+   <div id="welcome-page">
+    WELCOME TO HEKIMA SCHOOL MANAGEMENT SYSTEM YOUR TRUSTED PARTNER FOR ACADEMIC EXCELLENCE
+   </div>
+   <footer>
+        &copy;Erick wafula 2026
+   </footer>
 </body>
 </html>
