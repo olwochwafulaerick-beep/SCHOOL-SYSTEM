@@ -7,9 +7,10 @@ table,th,td {
     border-style: outset;
     border-width: 3px;
     border-color: rgba(0, 128, 0, 0.553);
-    float: left;
+    float: center;
     padding: 20px 20px;
     background-color: rgba(0, 128, 0, 0.505);
+    max-width: fit-content;
 }
 
 input {
@@ -29,9 +30,11 @@ label {
     border-style: outset;
     border-width: 3px;
     border-color: rgba(0, 128, 0, 0.553);
-    float: left;
+    float: center;
     padding: 20px 20px;
     background-color: rgba(0, 128, 0, 0.505);
+    margin: auto;
+    max-width: fit-content;
 
 }
 
@@ -82,7 +85,7 @@ label {
  hr {
     font-weight: bolder;
  }
-
+/*
  #welcome-page {
     background-image: url("IMAGES/School image.png");
     background-repeat: no-repeat;
@@ -91,4 +94,10 @@ label {
     font-size: 100px;
     color: black;
     text-align: center;
+ }
+    */
+ body {
+    background-image: url("IMAGES/School image.png");
+    background-repeat: no-repeat;
+    background-size: cover;
  }

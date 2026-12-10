@@ -8,95 +8,97 @@
     <script src="index.js"></script>
 </head>
 <body>
-    <header>
-        <nav>
-            <h1>HEKIMA SCHOOL MANAGEMENT SYSTEM</h1>
-        </nav> 
-   </header>
-   <aside>
-        <button class="nav-btns" id="admin-section">Admin</button>
-        <button class="nav-btns" id="tutors-section">Tutors</button>
-        <button class="nav-btns" id="students-section">Students</button>
-        <button class="nav-btns" id="finances-section">Finances</button>
-        <button class="nav-btns" id="exams-section">Exams</button>
-        
-   </aside>
-   <hr>
-   <section id="admin" style="display: none;">
-        <div class="form">
-            <button class="admin-btns">ADMIT NEW STUDENTS</button><br>
-            <button class="admin-btns">EMPLOY NEW TUTORS</button><br>
-            <button class="admin-btns">VIEW STUDENT RECORDS</button>
-        </div>
+    <center>
+        <header>
+            <nav>
+                <h1>HEKIMA SCHOOL MANAGEMENT SYSTEM</h1>
+            </nav> 
+        </header>
+        <aside>
+            <button class="nav-btns" id="admin-section">Admin</button>
+            <button class="nav-btns" id="tutors-section">Tutors</button>
+            <button class="nav-btns" id="students-section">Students</button>
+            <button class="nav-btns" id="finances-section">Finances</button>
+            <button class="nav-btns" id="exams-section">Exams</button>
+                
+        </aside>
+        <hr>
+        <section id="admin">
+                
+            <div class="form" id="admin-navigation" style="display: none;">
+                <button class="admin-btns" id="admit-new-student">ADMIT NEW STUDENTS</button><br>
+                <button class="admin-btns" id="employ-new-tutor">EMPLOY NEW TUTORS</button><br>
+                <button class="admin-btns">VIEW STUDENT RECORDS</button>
+            </div>
+            
 
-        <div id="student-admission-form" class="form">
-            <center>
+            <div id="student-admission-form" class="form" style="display: none;">
+                <center>
 
-                <form action="POST">
-                    <H2>ADMISSION FORM</H2>
-                    <label for="student-name">Student name</label><br><br>
-                    <input type="text" id="student-name"><br><br>
-                    <label for="student-stream">student stream</label><br><br>
-                    <input type="text" id="student-stream"><br><br>
-                    <label for="student-age">age</label><br><br>
-                    <input type="number" id="student-age"><br><br>
-                    <label for="parent-contact">parent contact</label><br><br>
-                    <input type="text" id="parent-contact"><br><br>
-                </form>
-            </center>
-        </div>
-        <div id="student-records-table">
-            <table>
-                <tr>
-                    <th>STUDENT NAME</th>
-                    <th>STUDENT STREAM</th>
-                    <th>STUDENT AGE</th>
-                    <th>PARENT CONTACT</th>
-                </tr>
-            </table>
+                    <form action="POST">
+                        <H2>ADMISSION FORM</H2>
+                        <label for="student-name">Student name</label><br><br>
+                        <input type="text" id="student-name"><br><br>
+                        <label for="student-stream">student stream</label><br><br>
+                        <input type="text" id="student-stream"><br><br>
+                        <label for="student-age">age</label><br><br>
+                        <input type="number" id="student-age"><br><br>
+                        <label for="parent-contact">parent contact</label><br><br>
+                        <input type="text" id="parent-contact"><br><br>
+                    </form>
+                </center>
+            </div>
+            <div id="student-records-table" style="display: none;">
+                <table>
+                    <tr>
+                        <th>STUDENT NAME</th>
+                        <th>STUDENT STREAM</th>
+                        <th>STUDENT AGE</th>
+                        <th>PARENT CONTACT</th>
+                    </tr>
+                </table>
 
-        </div>
-        <div id="tutors-employment-form" class="form">
-            <center>
+            </div>
+            <div id="tutors-employment-form" class="form" style="display: none;">
+                <center>
 
-                <form action="POST">
-                    <H2>EMPLOYMENT FORM</H2>
-                    <label for="student-name">Teachers Name</label><br><br>
-                    <input type="text" id="teachers-name"><br><br>
-                    <label for="TSC-number">TSC Number</label><br><br>
-                    <input type="text" id="TSC-number"><br><br>
-                    <label for="teachers-contact">CONTACT</label><br><br>
-                    <input type="text" id="teachers-contact"><br><br>
-                    <label for="teachers-gender">GENDER</label><br><br>
-                    <div style="display: inline-flex; gap: 10px;">
-                        <input type="radio" name="gender" value="Male"><h3>Male</h3>
-                        <input type="radio" name="gender" value="Female"><h3>Female</h3>
-                    </div>
-                </form>
-            </center>
-        </div>
-        <div id="tutors-records">
-            <table>
-                <tr>
-                    <th>TEACHERS NAME</th>
-                    <th>TEACHERS TITLE</th>
-                    <th>TSC NUMBER</th>
-                    <th></th>
-                </tr>
-            </table>
+                    <form action="POST">
+                        <H2>EMPLOYMENT FORM</H2>
+                        <label for="student-name">Teachers Name</label><br><br>
+                        <input type="text" id="teachers-name"><br><br>
+                        <label for="TSC-number">TSC Number</label><br><br>
+                        <input type="text" id="TSC-number"><br><br>
+                        <label for="teachers-contact">CONTACT</label><br><br>
+                        <input type="text" id="teachers-contact"><br><br>
+                        <label for="teachers-gender">GENDER</label><br><br>
+                        <div style="display: inline-flex; gap: 10px;">
+                            <input type="radio" name="gender" value="Male"><h3>Male</h3>
+                            <input type="radio" name="gender" value="Female"><h3>Female</h3>
+                        </div>
+                    </form>
+                </center>
+            </div>
+            <div id="tutors-records" style="display: none;">
+                <table>
+                    <tr>
+                        <th>TEACHERS NAME</th>
+                        <th>TEACHERS TITLE</th>
+                        <th>TSC NUMBER</th>
+                        <th></th>
+                    </tr>
+                </table>
 
-        </div>
-   </section>
-   <section id="teachers"></section>
-   <section id="students"></section>
-   <section id="fees"></section>
-   <section id="results"></section>
+            </div>
+        </section>
+        <section id="teachers"></section>
+        <section id="students"></section>
+        <section id="fees"></section>
+        <section id="results"></section>
 
-   <div id="welcome-page">
-    WELCOME TO HEKIMA SCHOOL MANAGEMENT SYSTEM YOUR TRUSTED PARTNER FOR ACADEMIC EXCELLENCE
-   </div>
-   <footer>
-        &copy;Erick wafula 2026
-   </footer>
+        <hr>
+        <footer>
+                &copy;Erick wafula 2026
+        </footer>
+   </center>
 </body>
 </html>
