@@ -1,0 +1,36 @@
+table,th,td {
+    border-style: solid;
+}
+
+#student-admission-form {
+    border-radius: 10px;
+    border-style: outset;
+    border-width: 3px;
+    border-color: rgba(0, 128, 0, 0.553);
+    float: left;
+    padding: 20px 20px;
+    background-color: rgba(0, 128, 0, 0.505);
+}
+
+input {
+    border-radius: 10px;
+    height: 40px;
+    width: 100%;
+}
+label {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-weight: 70px;
+    text-align: left;
+}
+
+.form {
+    border-radius: 10px;
+    border-style: outset;
+    border-width: 3px;
+    border-color: rgba(0, 128, 0, 0.553);
+    float: left;
+    padding: 20px 20px;
+    background-color: rgba(0, 128, 0, 0.505);
+
+}
