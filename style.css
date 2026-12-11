@@ -1,4 +1,11 @@
-table,th,td {
+th,td,tr {
+    border-style: solid;
+}
+
+th {
+    background-color: green;
+}
+tbody {
     border-style: solid;
 }
 

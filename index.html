@@ -35,7 +35,7 @@
             <div id="student-admission-form" class="form" style="display: none;">
                 <center>
 
-                    <form action="POST">
+                    <form>
                         <H2>ADMISSION FORM</H2>
                         <label for="student-name">Student name</label><br><br>
                         <input type="text" id="student-name"><br><br>
@@ -45,9 +45,12 @@
                         <input type="number" id="student-age"><br><br>
                         <label for="parent-contact">parent contact</label><br><br>
                         <input type="text" id="parent-contact"><br><br>
+                        <button id="submit-student-form" class="form" type="button">SUBMIT</button>
                     </form>
                 </center>
             </div>
+
+
             <div id="student-records-table" style="display: none;">
                 <table>
                     <tr>
@@ -56,13 +59,17 @@
                         <th>STUDENT AGE</th>
                         <th>PARENT CONTACT</th>
                     </tr>
+                    <tbody id="student-database"></tbody>
                 </table>
 
             </div>
+
+
+
             <div id="tutors-employment-form" class="form" style="display: none;">
                 <center>
 
-                    <form action="POST">
+                    <form>
                         <H2>EMPLOYMENT FORM</H2>
                         <label for="student-name">Teachers Name</label><br><br>
                         <input type="text" id="teachers-name"><br><br>
@@ -74,10 +81,14 @@
                         <div style="display: inline-flex; gap: 10px;">
                             <input type="radio" name="gender" value="Male"><h3>Male</h3>
                             <input type="radio" name="gender" value="Female"><h3>Female</h3>
-                        </div>
+                        </div><br><br>
+                        <button id="submit-employment-form" class="form" type="button">SUBMIT</button>
                     </form>
                 </center>
             </div>
+
+
+
             <div id="tutors-records" style="display: none;">
                 <table>
                     <tr>
@@ -86,6 +97,7 @@
                         <th>TSC NUMBER</th>
                         <th></th>
                     </tr>
+                    <tbody></tbody>
                 </table>
 
             </div>
