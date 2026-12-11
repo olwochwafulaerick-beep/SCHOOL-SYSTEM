@@ -1,6 +1,10 @@
 th,td,tr {
     border-style: solid;
 }
+tr {
+    background-color: blueviolet;
+    color: white;
+}
 
 th {
     background-color: green;

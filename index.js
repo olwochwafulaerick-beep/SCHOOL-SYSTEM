@@ -23,6 +23,9 @@ document.addEventListener("DOMContentLoaded",function(){
 
     const studentrecords = [];
     const teachersrecords = [];
+
+    localStorage.setItem('student-database',studentrecords)
+    
     function collectstudentdata(){
         const studentName = document.getElementById("student-name").value;
         const studentStream = document.getElementById("student-stream").value;
@@ -36,6 +39,7 @@ document.addEventListener("DOMContentLoaded",function(){
         const studentagecell = document.createElement("td");
         const studentcontactcell = document.createElement("td");
 
+        
         const personStudent = {
             studentName : studentName,
             studentStream : studentName,
@@ -44,7 +48,13 @@ document.addEventListener("DOMContentLoaded",function(){
             
         }
 
-        studentrecords.push(personStudent)
+        studentnamecell.innerText = personStudent.studentName;
+        studentstreamcell.innerText = personStudent.studentAge;
+        studentagecell.innerText = personStudent.studentAge;
+        studentcontactcell.innerText = personStudent.parentContact;
+
+
+        studentrecords.unshift(personStudent)
 
         
         
@@ -54,6 +64,9 @@ document.addEventListener("DOMContentLoaded",function(){
         const kastudent = document.createElement("tr")
 
         kastudent.appendChild(studentnamecell);
+        kastudent.appendChild(studentstreamcell);
+        kastudent.appendChild(studentagecell);
+        kastudent.appendChild(studentcontactcell);
 
         document.getElementById("student-database").appendChild(kastudent);
     }
@@ -61,7 +74,7 @@ document.addEventListener("DOMContentLoaded",function(){
     document.getElementById("submit-student-form").addEventListener("click",function(){
         collectstudentdata();
     
-        console.log(studentrecords)
+        
     })
 
     
